@@ -9,16 +9,16 @@ const HomeScreen = () => {
   return (
     <SafeAreaView style={{ flex: 1 }}>
       <Header></Header>
-      <Category></Category>
+      {/* <Category></Category>
       <FlatList
         data={ProductData}
         renderItem={({ item }) => <ProductCard productData={item} />}
         keyExtractor={item => item.id.toString()}
-        numColumns={2} // ← this creates 2 columns
-        columnWrapperStyle={styles.row} // ← space between items in row
+        numColumns={2} 
+        columnWrapperStyle={styles.row} 
         contentContainerStyle={styles.list}
         showsVerticalScrollIndicator={false}
-      ></FlatList>
+      ></FlatList> */}
     </SafeAreaView>
   );
 };
@@ -31,7 +31,7 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
   },
   row: {
-    justifyContent: 'space-between', // or 'space-around'
+    justifyContent: 'space-between',
     marginBottom: 16,
   },
 });
