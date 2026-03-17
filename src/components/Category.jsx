@@ -1,51 +1,54 @@
-import { ScrollView, StyleSheet, Text, View,Image } from 'react-native'
-import React from 'react'
+import { ScrollView, StyleSheet, Text, View, Image } from 'react-native';
+import React from 'react';
 const logo = {
   uri: 'https://reactnative.dev/img/tiny_logo.png',
-  width: 64,
-  height: 64,
 };
+import CategoryList from '../../data/Category.json';
 
 const Category = () => {
   return (
-    <View>
-      <ScrollView horizontal>
-    <Text style={{fontSize: 96}}>Scroll me plz</Text>
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Text style={{fontSize: 96}}>If you like</Text>
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Text style={{fontSize: 96}}>Scrolling down</Text>
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Text style={{fontSize: 96}}>What's the best</Text>
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Text style={{fontSize: 96}}>Framework around?</Text>
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Image source={logo} />
-    <Text style={{fontSize: 80}}>React Native</Text>
-  </ScrollView>
+    <View style={{marginVertical:10}}>
+      <ScrollView horizontal contentContainerStyle={styles.scrollContent}
+      showsHorizontalScrollIndicator={false}>
+        {CategoryList.map(category => (
+          <View key={category.id} style={{ flex: 1,marginHorizontal:10}}>
+            <View style={styles.Category}>
+              <Image
+                source={category}
+                style={{
+                  resizeMode: 'contain',
+                  width: '100%',
+                  height: '100%',
+                }}
+              ></Image>
+            </View>
+            <Text style={styles.label}>{category.label}</Text>
+          </View>
+        ))} 
+      </ScrollView>
     </View>
-  )
-}
+  );
+};
 
-export default Category
+export default Category;
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+  Category: {
+    height: 60,
+    width: 60,
+    borderRadius: 50,
+    marginTop: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    overflow: 'hidden',
+  },
+  scrollContent: {
+    paddingHorizontal: 12, // breathing room on sides
+  },
+  label: {
+    fontSize: 12,
+    color: '#333',
+    textAlign: 'center',
+  },
+
+});

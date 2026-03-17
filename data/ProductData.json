@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "productName": "Wireless Bluetooth Headphones",
+    "price": 2499.00,
+    "currency": "₹"
+  },
+  {
+    "id": 2,
+    "productName": "Smartwatch Series 5",
+    "price": 6499.00,
+    "currency": "₹"
+  },
+  {
+    "id": 3,
+    "productName": "4K Smart LED TV 43 inch",
+    "price": 28990.00,
+    "currency": "₹"
+  },
+  {
+    "id": 4,
+    "productName": "Noise Cancelling Earbuds Pro",
+    "price": 1799.00,
+    "currency": "₹"
+  },
+  {
+    "id": 5,
+    "productName": "Gaming Laptop RTX 4060",
+    "price": 94990.00,
+    "currency": "₹"
+  },
+  {
+    "id": 6,
+    "productName": "Portable Power Bank 20000mAh",
+    "price": 1299.00,
+    "currency": "₹"
+  },
+  {
+    "id": 7,
+    "productName": "Mechanical Gaming Keyboard RGB",
+    "price": 3499.00,
+    "currency": "₹"
+  },
+  {
+    "id": 8,
+    "productName": "Fitness Tracker Band",
+    "price": 999.00,
+    "currency": "₹"
+  },
+  {
+    "id": 9,
+    "productName": "Stainless Steel Water Bottle 1L",
+    "price": 799.00,
+    "currency": "₹"
+  },
+  {
+    "id": 10,
+    "productName": "Wireless Mouse Ergonomic",
+    "price": 1199.00,
+    "currency": "₹"
+  }
+]
