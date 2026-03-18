@@ -5,6 +5,7 @@ import Header from '../components/Header';
 import Category from '../components/Category';
 import ProductCard from '../components/ProductCard';
 import ProductData from '../../data/ProductData.json';
+import ProductDetails from '../components/ProductDetails'
 const HomeScreen = () => {
   return (
     <SafeAreaView style={{ flex: 1 }}>
@@ -19,6 +20,8 @@ const HomeScreen = () => {
         contentContainerStyle={styles.list}
         showsVerticalScrollIndicator={false}
       ></FlatList> */}
+    
+    <ProductDetails></ProductDetails>
     </SafeAreaView>
   );
 };
