@@ -5,23 +5,22 @@ import Header from '../components/Header';
 import Category from '../components/Category';
 import ProductCard from '../components/ProductCard';
 import ProductData from '../../data/ProductData.json';
-import ProductDetails from '../components/ProductDetails'
-const HomeScreen = () => {
+import ProductDetails from './ProductDetailsScreen'
+const HomeScreen = ({ navigation }) => {
   return (
     <SafeAreaView style={{ flex: 1 }}>
       <Header></Header>
-      {/* <Category></Category>
+      <Category></Category>
       <FlatList
         data={ProductData}
-        renderItem={({ item }) => <ProductCard productData={item} />}
+        renderItem={({ item }) => <ProductCard productData={item} navigation={navigation}  />}
         keyExtractor={item => item.id.toString()}
         numColumns={2} 
         columnWrapperStyle={styles.row} 
         contentContainerStyle={styles.list}
         showsVerticalScrollIndicator={false}
-      ></FlatList> */}
-    
-    <ProductDetails></ProductDetails>
+      ></FlatList>
+  
     </SafeAreaView>
   );
 };

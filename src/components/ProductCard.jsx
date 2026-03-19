@@ -1,13 +1,11 @@
 // ProductCard.jsx
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Alert, Image, Pressable, StyleSheet, Text, View } from 'react-native';
 import React from 'react';
 import { HeartIcon } from 'lucide-react-native';
 
-const ProductCard = (props) => {
-  const { productData } = props;
-
+const ProductCard = ({ productData, navigation }) => {
   return (
-    <View style={styles.Container}>
+    <Pressable style={styles.Container} onPress={() => { navigation.navigate("ProductDetails", { product: productData })}} >
       <Image
         source={{ uri: productData.imageUrl || 'https://reactnative.dev/img/tiny_logo.png' }}
         style={styles.image}
@@ -20,7 +18,7 @@ const ProductCard = (props) => {
       <Text style={styles.name} numberOfLines={2}>
         {productData.productName}
       </Text>
-    </View>
+    </Pressable>
   );
 };
 

@@ -12,6 +12,7 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 import HomeScreen from './src/screens/HomeScreen';
+import AppNavigator from  './src/navigation/routes'
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
@@ -28,7 +29,8 @@ function AppContent() {
 
   return (
     <View style={styles.container}>
-      <HomeScreen />
+      <AppNavigator />
+      {/* <HomeScreen /> */}
     </View>
   );
 }

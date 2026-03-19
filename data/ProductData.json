@@ -4,71 +4,89 @@
     "productName": "Wireless Bluetooth Headphones",
     "price": 2499.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
-    
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.5,
+    "review": "1.5k"
   },
   {
     "id": 2,
     "productName": "Smartwatch Series 5",
     "price": 6499.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
-    
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.2,
+    "review": "1.5k"
   },
   {
     "id": 3,
     "productName": "4K Smart LED TV 43 inch",
     "price": 28990.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.7,
+    "review": "1.5k"
   },
   {
     "id": 4,
     "productName": "Noise Cancelling Earbuds Pro",
     "price": 1799.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.3,
+    "review": "1.5k"
   },
   {
     "id": 5,
     "productName": "Gaming Laptop RTX 4060",
     "price": 94990.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.6,
+    "review": "1.5k"
   },
   {
     "id": 6,
     "productName": "Portable Power Bank 20000mAh",
     "price": 1299.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.4,
+    "review": "1.5k"
   },
   {
     "id": 7,
     "productName": "Mechanical Gaming Keyboard RGB",
     "price": 3499.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.5,
+    "review": "1.5k"
   },
   {
     "id": 8,
     "productName": "Fitness Tracker Band",
     "price": 999.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.1,
+    "review": "1.5k"
   },
   {
     "id": 9,
     "productName": "Stainless Steel Water Bottle 1L",
     "price": 799.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.8,
+    "review": "1.5k"
   },
   {
     "id": 10,
     "productName": "Wireless Mouse Ergonomic",
     "price": 1199.00,
     "currency": "₹",
-    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati"
+    "description" : " please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentati",
+    "rating": 4.4,
+    "review": "1.3k"
   }
 ]
